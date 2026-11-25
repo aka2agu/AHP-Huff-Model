@@ -1,0 +1,5 @@
+﻿scenario,beta,changed_vs_traditional,changed_vs_traditional_pct,changed_vs_ahp
+traditional,2.0,0,0.0,23030
+ahp,2.0,23030,62.93553411854727,0
+equal_weight_20261028,2.0,18819,51.42786871806083,4683
+equal_weight_full_precision,2.0,18819,51.42786871806083,4683
